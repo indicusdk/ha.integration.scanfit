@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {"title": "Scanfit", "description": "Log ind med din Scanfit-konto (e-mail og adgangskode).", "data": {"email": "E-mail", "password": "Adgangskode"}},
+      "reauth_confirm": {"title": "Log ind igen", "description": "Scanfit afviste login. Skriv din adgangskode igen.", "data": {"password": "Adgangskode"}}
+    },
+    "error": {"invalid_auth": "Forkert e-mail eller adgangskode.", "cannot_connect": "Kunne ikke forbinde til Scanfit."},
+    "abort": {"already_configured": "Denne Scanfit-konto er allerede tilføjet.", "reauth_successful": "Login opdateret."}
+  }
+}
